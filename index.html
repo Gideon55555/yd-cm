@@ -5,7 +5,7 @@
 <meta property="og:title" content="Merry Christmas, YD">
 <meta property="og:description" content="Turn your sound on and open this.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Figtree:wght@400;600&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:dark;--ink:#17303c;--red:#d02033;--deep:#8f1220;--coral:#ffb39b;--paper:#fffaf2}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
@@ -211,7 +211,7 @@ function letters(e,t){e.className='ln';e.setAttribute('aria-label',t);let i=0;e.
 $('dots').children[0].classList.add('y');
 
 /* scene 0 */
-$('bal').onclick=()=>{const r=$('bal').getBoundingClientRect();play('silent');boom(.5,1600);burst(r.x+r.width/2,r.y+r.height*.3,130,800);$('bal').hidden=true;$('ttl').hidden=false;letters($('ttl'),'Merry Christmas, YD');$('t0').textContent='I built you a little world. Come in.';$('next').hidden=false;done()};
+$('bal').onclick=()=>{ph.forEach(p=>{new Image().src=p[0]});const r=$('bal').getBoundingClientRect();play('silent');boom(.5,1600);burst(r.x+r.width/2,r.y+r.height*.3,130,800);$('bal').hidden=true;$('ttl').hidden=false;letters($('ttl'),'Merry Christmas, YD');$('t0').textContent='I built you a little world. Come in.';$('next').hidden=false;done()};
 
 /* scene 2: tree */
 const tier=(y,w,h)=>{const s=w/3;let d=`M200 ${y}Q${200+w*.35} ${y+h*.6} ${200+w} ${y+h}`;for(let i=0;i<6;i++)d+=`q${-s/2} 20 ${-s} 0`;return d+`Q${200-w*.35} ${y+h*.6} 200 ${y}z`};
